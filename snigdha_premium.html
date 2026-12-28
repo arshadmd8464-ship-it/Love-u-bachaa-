@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100711">
+<title>For Snigdha — A Little Forever</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+:root{--rose:#f6a6c4;--pink:#f36c9f;--cream:#fff0f5;--muted:#d9b8c8;--gold:#e9c58b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#100711;color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% -10%,#65234288,transparent 55%),radial-gradient(ellipse at 100% 70%,#3d173344,transparent 45%);z-index:-1}
+nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:15px clamp(18px,6vw,72px);background:#100711d9;border-bottom:1px solid #f6a6c426;backdrop-filter:blur(18px)}
+.logo{font-size:.83rem;letter-spacing:2px;text-transform:uppercase;color:var(--rose)}nav button,.btn{border:1px solid #f6a6c477;border-radius:99px;background:linear-gradient(135deg,#f18ab1,#b94c7d);color:#230b18;padding:12px 20px;font-weight:700;cursor:pointer;box-shadow:0 8px 28px #e45b9140}
+main{max-width:950px;margin:auto;padding:0 20px 70px}.hero{min-height:82vh;display:grid;place-items:center;text-align:center;padding:75px 10px 60px;position:relative}
+.kicker{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font-size:.7rem}.hero h1{font:clamp(3.8rem,13vw,8rem)/.98 'Playfair Display',serif;font-weight:500;color:var(--rose);margin:22px 0;text-shadow:0 0 55px #f36c9f44}.hero h1 em{display:block;color:var(--cream);font-size:.55em}
+.hero p{max-width:550px;color:var(--muted);line-height:1.9;margin:0 auto 28px;font-size:1rem}.orb{font-size:4rem;color:#f36c9f;filter:drop-shadow(0 0 22px #f36c9f99);animation:beat 2.1s ease-in-out infinite;margin:8px}
+@keyframes beat{50%{transform:scale(1.13)}}
+.scroll{display:block;margin-top:50px;color:#d9a9bd;font-size:.72rem;letter-spacing:2px;text-transform:uppercase}
+.section{margin:22px 0;padding:clamp(24px,5vw,48px);border:1px solid #f6a6c42d;border-radius:26px;background:linear-gradient(145deg,#291321d9,#180d19e8);box-shadow:0 20px 65px #0005;position:relative;overflow:hidden}
+.section:after{content:"✧";position:absolute;right:22px;top:14px;color:#f6a6c455;font-size:1.5rem}
+h2{font:clamp(1.8rem,6vw,2.7rem) 'Playfair Display',serif;text-align:center;color:var(--rose);font-weight:500;margin:0 0 24px}
+.copy{max-width:690px;margin:auto;text-align:center;color:#f2dce6;line-height:2;font-size:1.02rem}.sign{font:italic 1.5rem 'Playfair Display',serif;color:var(--rose);margin-top:24px}
+.music{text-align:center}.music p{color:var(--muted);line-height:1.8}.player{max-width:560px;aspect-ratio:16/9;margin:24px auto 0;border:1px solid #f6a6c466;border-radius:18px;overflow:hidden;background:#080508;box-shadow:0 15px 45px #0008}.player iframe{width:100%;height:100%;border:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:13px}.tile{padding:22px 14px;text-align:center;border:1px solid #f6a6c433;border-radius:18px;background:#ffffff08;color:#f7dce7;line-height:1.6}.tile span{display:block;font-size:1.5rem;margin-bottom:10px}.tile b{display:block;color:var(--rose);font:1.15rem 'Playfair Display',serif;margin-bottom:5px}
+.code{max-width:690px;margin:auto;padding:22px;border-radius:16px;background:#09070b;border:1px solid #f6a6c433;color:#f5b5cf;font: .88rem/1.9 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;text-align:left}
+.final{text-align:center}.final .large{font:clamp(2.2rem,8vw,4rem) 'Playfair Display',serif;color:var(--cream);line-height:1.2}.final .large em{color:var(--rose)}.reveal{display:none;color:var(--rose);font:italic 1.35rem 'Playfair Display',serif;margin:24px auto 0;line-height:1.7}.reveal.show{display:block;animation:appear .8s ease}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+footer{text-align:center;color:#a98999;font-size:.78rem;letter-spacing:1px;padding:28px 12px 45px}
+.float{position:fixed;bottom:-35px;z-index:20;pointer-events:none;color:#f6a6c4;animation:rise 7s linear forwards}@keyframes rise{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+a{color:var(--rose)}button:focus-visible{outline:2px solid white;outline-offset:4px}
+@media(max-width:520px){nav{padding:13px 15px}.logo{font-size:.68rem}.hero{min-height:76vh}.section{border-radius:20px}}
+</style></head>
+<body>
+<nav><div class="logo">A small page, a big feeling</div><button id="songBtn">♫ Our song</button></nav>
+<main>
+<section class="hero">
+<div><div class="kicker">A little something made just for you</div><h1>Snigdha<em>you make life sweeter</em></h1><div class="orb">♡</div><p>Some feelings deserve more than a text message. So I made you a little place on the internet — thoughtful, warm, and just for you.</p><button class="btn" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">Discover your surprise&nbsp; ↓</button><span class="scroll">Made with care · Arshad</span></div>
+</section>
+<section class="section music" id="music"><h2>A song for this moment</h2><p>Press play, take a little pause, and let this song set the mood. ♡</p><div class="player"><iframe src="https://www.youtube-nocookie.com/embed/Cb6wuzOurPc?rel=0&playsinline=1" title="A song for Snigdha" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe></div><p style="font-size:.82rem">Having trouble? <a href="https://youtu.be/Cb6wuzOurPc" target="_blank" rel="noopener">Listen on YouTube</a></p></section>
+<section class="section" id="letter"><h2>A note from my heart</h2><div class="copy">Dear Snigdha,<br><br>I wanted to make something different for you — something you could open and know that someone took a little time just to make you smile.<br><br>You make ordinary moments feel special. Your smile, your kindness, and the little things that make you who you are mean more than I can fit into a message. I may not always find the perfect words, but I hope you never forget how appreciated you are.<br><br>Thank you for being exactly you.<div class="sign">With love, Arshad ♡</div></div></section>
+<section class="section"><h2>The little things that make you, you</h2><div class="cards"><div class="tile"><span>✧</span><b>Your smile</b>A little brightness on an ordinary day.</div><div class="tile"><span>♡</span><b>Your kindness</b>Something truly worth celebrating.</div><div class="tile"><span>🦋</span><b>Your own magic</b>There is nobody quite like you.</div><div class="tile"><span>∞</span><b>Our moments</b>Little memories I hold close.</div></div></section>
+<section class="section"><h2>Written in code, meant from the heart</h2><div class="code">const favouriteHuman = "Snigdha";
+
+function makeTodayBrighter() {
+  share_a_smile();
+  create_a_memory();
+  say("You are appreciated. ♡");
+}
+
+while (life_is_happening) {
+  keep_being_kind();
+  keep_choosing_happiness();
+}</div></section>
+<section class="section final"><h2>Before you go…</h2><div class="large">A little reminder:<br><em>you are wonderful.</em></div><p class="copy" style="margin:18px auto 25px">This page may be made of pixels and code, but the thought behind it is real. Keep smiling, Snigdha. ♡</p><button class="btn" id="surprise">One last surprise ✨</button><div class="reveal" id="reveal">If this made you smile even a little, then this tiny project did exactly what it was made to do. ❤️</div></section>
+</main><footer>CRAFTED WITH ♡ BY ARSHAD &nbsp;·&nbsp; JUST FOR SNIGDHA</footer>
+<script>
+document.getElementById('songBtn').addEventListener('click',()=>document.getElementById('music').scrollIntoView({behavior:'smooth'}));
+document.getElementById('surprise').addEventListener('click',()=>{document.getElementById('reveal').classList.toggle('show');for(let i=0;i<22;i++){let e=document.createElement('span');e.className='float';e.textContent=['♡','✧','♥'][i%3];e.style.left=Math.random()*100+'vw';e.style.fontSize=(15+Math.random()*22)+'px';e.style.animationDuration=(5+Math.random()*4)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),9500)}});
+</script></body></html>
